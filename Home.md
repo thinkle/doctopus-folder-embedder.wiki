@@ -7,7 +7,7 @@ Open a new spreadsheet and open the Doctopus Folder Embedder Add-On
 [](https://sites.google.com/site/tmhscripts/_/rsrc/1446125562792/home/doctopus-folder-embedder/Screenshot%20from%202015-10-29%2009%3A32%3A16.png)
 Then, once the rosters load, select the relevant rosters:
 	
-![](https://sites.google.com/site/tmhscripts/_/rsrc/1446125562792/home/doctopus-folder-embedder/Screenshot%20from%202015-10-29%2009%3A32%3A16.png) → [](https://sites.google.com/site/tmhscripts/_/rsrc/1446125309277/home/doctopus-folder-embedder/Screenshot%20from%202015-10-29%2009%3A28%3A01.png) 		 
+[](https://sites.google.com/site/tmhscripts/_/rsrc/1446125562792/home/doctopus-folder-embedder/Screenshot%20from%202015-10-29%2009%3A32%3A16.png) → [](https://sites.google.com/site/tmhscripts/_/rsrc/1446125309277/home/doctopus-folder-embedder/Screenshot%20from%202015-10-29%2009%3A28%3A01.png) 		 
 
 ##Step 2: Load the Rosters
 
